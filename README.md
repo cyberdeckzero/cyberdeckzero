@@ -2,9 +2,9 @@
 <h3 align="center">Passionate Web Developer | Crafting Exceptional User Experiences🚀</h3>
 
 
-- 🔭 I’m currently looking for **freelance opportunities**
+- 🔭 I’m currently looking for **WEB3 projects**
 
-- 🌱 I’m currently learning **NextJS**
+- 🌱 I’m currently learning **WEB3**
 
 - 👯 I’m looking to collaborate on **web3 based Projects**
 
