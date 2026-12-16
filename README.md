@@ -65,7 +65,7 @@ root@cyberdeckzero:~$ cat profile.json
 ## // TELEMETRY
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cyberdeckzero&show_icons=true&hide_border=true&bg_color=05060A&title_color=00F0FF&text_color=E6EDF3&icon_color=FF2BD6&include_all_commits=true&rank_icon=github" height="175" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=cyberdeckzero&show_icons=true&hide_border=true&bg_color=05060A&title_color=00F0FF&text_color=E6EDF3&icon_color=FF2BD6&rank_icon=github" height="175" alt="GitHub stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyberdeckzero&layout=compact&hide_border=true&bg_color=05060A&title_color=FF2BD6&text_color=E6EDF3&langs_count=8" height="175" alt="Top languages">
 </p>
 
