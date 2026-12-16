@@ -65,12 +65,12 @@ root@cyberdeckzero:~$ cat profile.json
 ## // TELEMETRY
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cyberdeckzero&show_icons=true&hide_border=true&bg_color=05060A&title_color=00F0FF&text_color=E6EDF3&icon_color=FF2BD6&rank_icon=github" height="175" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyberdeckzero&layout=compact&hide_border=true&bg_color=05060A&title_color=FF2BD6&text_color=E6EDF3&langs_count=8" height="175" alt="Top languages">
+  <img src="./assets/telemetry.svg" width="100%" alt="System telemetry: 30.1K source lines across 6 featured builds, 109 commits in SpecSync, 27 test files in Meetly, 23 Python modules in savethetokens">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=cyberdeckzero&hide_border=true&background=05060A&ring=00F0FF&fire=FF2BD6&currStreakLabel=39FF14&sideLabels=E6EDF3&dates=7F8AA3&currStreakNum=00F0FF&sideNums=FF2BD6" height="165" alt="GitHub streak">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyberdeckzero&layout=compact&hide_border=true&bg_color=05060A&title_color=FF2BD6&text_color=E6EDF3&langs_count=8" height="170" alt="Top languages">
+  <img src="https://streak-stats.demolab.com?user=cyberdeckzero&hide_border=true&background=05060A&ring=00F0FF&fire=FF2BD6&currStreakLabel=39FF14&sideLabels=E6EDF3&dates=7F8AA3&currStreakNum=00F0FF&sideNums=FF2BD6" height="170" alt="GitHub streak">
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
