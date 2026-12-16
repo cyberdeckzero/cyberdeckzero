@@ -1,32 +1,78 @@
-<h1 align="center">Hi 👋, I'm Raghav Sharma</h1>
-<h3 align="center">Passionate Web Developer | Crafting Exceptional User Experiences🚀</h3>
-
-
-- 🔭 I’m currently looking for **WEB3 projects**
-
-- 🌱 I’m currently learning **WEB3**
-
-- 👯 I’m looking to collaborate on **web3 based Projects**
-
-- 💬 Ask me about **ReactJS and Video Games**
-
-- 📫 How to reach me **redclaww02@gmail.com**
-
-- ⚡ Fun fact **I have a diet of a monster**
-
-[![An image of @redclawww's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/redclawww)](https://holopin.io/@redclawww)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/red_claww" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="red_claww" height="30" width="40" /></a>
-<a href="https://instagram.com/_paradise303_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_paradise303_" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Raghav Sharma — Full-Stack Software Engineer, cyberpunk terminal banner">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/cyberdeckzero">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1100&color=00F0FF&center=true&vCenter=true&width=760&height=44&lines=Full-Stack+Engineer+%3A%3A+SaaS+%7C+Realtime+%7C+Cloud;TypeScript+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+Redis+%C2%B7+AWS;Shipping+production+systems+from+Indore%2C+India" alt="Typing lines: Full-Stack Engineer, SaaS, Realtime, Cloud">
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=redclawww&show_icons=true&locale=en&layout=compact" alt="redclawww" /></p>
+<p align="center">
+  <a href="https://raghav.life"><img src="https://img.shields.io/badge/PORTFOLIO-raghav.life-00F0FF?style=flat-square&labelColor=070B14&logo=vercel&logoColor=00F0FF" alt="Portfolio"></a>
+  <a href="mailto:redclaww02@gmail.com"><img src="https://img.shields.io/badge/EMAIL-redclaww02%40gmail.com-FF2BD6?style=flat-square&labelColor=070B14&logo=gmail&logoColor=FF2BD6" alt="Email"></a>
+  <a href="https://linkedin.com/in/redclawww"><img src="https://img.shields.io/badge/LINKEDIN-redclawww-39FF14?style=flat-square&labelColor=070B14&logo=linkedin&logoColor=39FF14" alt="LinkedIn"></a>
+  <a href="https://twitter.com/red_claww"><img src="https://img.shields.io/badge/X-red__claww-A06BFF?style=flat-square&labelColor=070B14&logo=x&logoColor=A06BFF" alt="X"></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=redclawww&show_icons=true&locale=en" alt="redclawww" /></p>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-# Redclawww
+## // ABOUT
+
+```text
+root@cyberdeckzero:~$ whoami
+raghav sharma :: full-stack software engineer
+
+root@cyberdeckzero:~$ cat profile.json
+{
+  "role": "Full-Stack Software Engineer",
+  "base": "Indore, MP, India",
+  "focus": ["production SaaS", "realtime analytics", "payments & auth infra", "AI workflows"],
+  "mode": "building · shipping · open to ambitious builds"
+}
+```
+
+## // STACK
+
+| MODULE | LOADOUT |
+| :--- | :--- |
+| **LANGUAGES** | `TypeScript` `JavaScript` `Python` `SQL` `Dart` `C/C++` |
+| **FRONTEND** | `Next.js` `React` `Tailwind CSS` `shadcn/ui` `TanStack Query` `Redux Toolkit` |
+| **BACKEND** | `Node.js` `Express` `tRPC` `REST` `Webhooks` `SSE / WebSockets` `Django` `Flask` |
+| **DATA** | `PostgreSQL` `MongoDB` `Redis` `Prisma` `Drizzle` `Supabase` |
+| **CLOUD / DEVOPS** | `AWS (EC2 · S3 · Lambda · ECR)` `Docker` `Nginx` `GitHub Actions` `GitLab CI` `Vercel` |
+| **INTEGRATIONS** | `Stripe` `Razorpay` `PostHog` `Sentry` `Better Auth` `Clerk` |
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+
+## // FEATURED BUILDS
+
+<p align="center">
+  <img src="./assets/builds.svg" width="100%" alt="Featured builds: Meetly, Imagnify, savethetokens, bettet-auth-poc, Flutter_UI, SpecSync">
+</p>
+
+| # | BUILD | WHAT IT DOES | STACK |
+| :-: | :--- | :--- | :--- |
+| 01 | **[Meetly](https://github.com/cyberdeckzero/Meetly)** | AI meeting intelligence platform — Turborepo monorepo with Next.js web app, Node API, and BullMQ workers | TypeScript · Next.js · Postgres · Drizzle · Redis · Better Auth |
+| 02 | **[Imagnify](https://github.com/cyberdeckzero/Imagnify)** | AI image studio with five generative workflows, subscription billing, and authenticated dashboards | Next.js · Stripe · Clerk · MongoDB · Cloudinary |
+| 03 | **[savethetokens](https://github.com/cyberdeckzero/savethetokens)** | Agent skill and CLI that cuts token burn via proactive compacting, context pruning, and savings telemetry | Python |
+| 04 | **[bettet-auth-poc](https://github.com/cyberdeckzero/bettet-auth-poc)** | Better Auth proof-of-concept with a pluggable data layer across factory API, JSON file, and MongoDB | TypeScript · Next.js · Better Auth · Docker |
+| 05 | **[Flutter_UI](https://github.com/cyberdeckzero/Flutter_UI)** | Cross-platform Flutter UI system with feature modules, custom painters, and an embedded game | Dart · Flutter |
+| 06 | **[SpecSync](https://github.com/cyberdeckzero/SpecSync)** · **[API](https://github.com/cyberdeckzero/SpecSync-Backend)** | AI phone comparer with a React/Vite client and an Express/MongoDB backend | TypeScript · React · Express · Google AI · MongoDB |
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+
+## // TELEMETRY
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=cyberdeckzero&show_icons=true&hide_border=true&bg_color=05060A&title_color=00F0FF&text_color=E6EDF3&icon_color=FF2BD6&include_all_commits=true&rank_icon=github" height="175" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyberdeckzero&layout=compact&hide_border=true&bg_color=05060A&title_color=FF2BD6&text_color=E6EDF3&langs_count=8" height="175" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=cyberdeckzero&hide_border=true&background=05060A&ring=00F0FF&fire=FF2BD6&currStreakLabel=39FF14&sideLabels=E6EDF3&dates=7F8AA3&currStreakNum=00F0FF&sideNums=FF2BD6" height="165" alt="GitHub streak">
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
+
+<p align="center"><code>&gt; END OF TRANSMISSION // <a href="https://raghav.life">raghav.life</a></code></p>
