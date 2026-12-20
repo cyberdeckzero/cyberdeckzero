@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 600" width="1280" height="600" role="img" aria-labelledby="buildsTitle buildsDesc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 752" width="1280" height="752" role="img" aria-labelledby="buildsTitle buildsDesc">
   <title id="buildsTitle">Featured builds by Raghav Sharma</title>
-  <desc id="buildsDesc">Six featured projects: Meetly, Imagnify, savethetokens, bettet-auth-poc, Flutter_UI and SpecSync.</desc>
+  <desc id="buildsDesc">Seven featured projects: Meetly, Imagnify, savethetokens, better-auth-poc, Flutter_UI, SpecSync and agent-telemetry.</desc>
 
   <defs>
     <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
@@ -63,12 +63,12 @@
     }
   ]]></style>
 
-  <rect width="1280" height="600" fill="url(#bg2)"/>
-  <rect width="1280" height="600" fill="url(#scan2)"/>
+  <rect width="1280" height="752" fill="url(#bg2)"/>
+  <rect width="1280" height="752" fill="url(#scan2)"/>
 
   <!-- header -->
   <text x="48" y="52" class="hd"><tspan fill="#00f0ff">//</tspan> FEATURED BUILDS</text>
-  <text x="1232" y="50" text-anchor="end" class="hd-dim">06 SELECTED SYSTEMS // PRODUCTION + R&amp;D</text>
+  <text x="1232" y="50" text-anchor="end" class="hd-dim">07 SELECTED SYSTEMS // PRODUCTION + R&amp;D</text>
   <line x1="48" y1="72" x2="1232" y2="72" stroke="url(#rule2)" stroke-width="1"/>
 
   <!-- 01 Meetly -->
@@ -110,12 +110,12 @@
     <text x="600" y="378" text-anchor="end" class="meta">6.8K LOC</text>
   </g>
 
-  <!-- 04 bettet-auth-poc -->
+  <!-- 04 better-auth-poc -->
   <g>
     <rect x="656" y="248" width="576" height="140" rx="8" fill="#070b13" stroke="#a06bff" stroke-opacity="0.5"/>
     <rect x="656" y="248" width="4" height="140" rx="2" fill="#a06bff"/>
     <text x="680" y="279" class="idx" fill="#a06bff">04 // INFRA / AUTH</text>
-    <text x="680" y="314" class="name">bettet-auth-poc</text>
+    <text x="680" y="314" class="name">better-auth-poc</text>
     <text x="680" y="336" class="tag" fill="#a06bff">AUTH ARCHITECTURE POC</text>
     <text x="680" y="361" class="desc">Pluggable data layer: factory API · JSON file · MongoDB</text>
     <text x="680" y="378" class="desc">Better Auth · email verify/reset · route guards · Docker</text>
@@ -149,6 +149,19 @@
     <text x="1208" y="530" text-anchor="end" class="meta">109 COMMITS</text>
   </g>
 
-  <line x1="48" y1="562" x2="1232" y2="562" stroke="url(#rule2)" stroke-width="1"/>
-  <text x="640" y="584" text-anchor="middle" class="hd-dim">FULL ARCHIVE // GITHUB.COM/CYBERDECKZERO</text>
+  <!-- 07 agent-telemetry -->
+  <g>
+    <rect x="48" y="552" width="1184" height="140" rx="8" fill="#070b13" stroke="#39ff14" stroke-opacity="0.5"/>
+    <rect x="48" y="552" width="4" height="140" rx="2" fill="#39ff14"/>
+    <text x="72" y="583" class="idx" fill="#39ff14">07 // OBSERVABILITY</text>
+    <text x="72" y="618" class="name">agent-telemetry</text>
+    <text x="72" y="640" class="tag" fill="#39ff14">AI AGENT MONITORING SYSTEM</text>
+    <text x="72" y="665" class="desc">Local monitoring for AI dev agents: stream normalization, session analysis, and Next.js dashboard</text>
+    <text x="72" y="682" class="desc">Weighted loop, drift &amp; failure detectors · Python CLI simulator · 6 Vitest suites</text>
+    <text x="1208" y="583" text-anchor="end" class="idx" fill="#39ff14">TS / PY / NEXT</text>
+    <text x="1208" y="682" text-anchor="end" class="meta">1.8K LOC</text>
+  </g>
+
+  <line x1="48" y1="714" x2="1232" y2="714" stroke="url(#rule2)" stroke-width="1"/>
+  <text x="640" y="736" text-anchor="middle" class="hd-dim">FULL ARCHIVE // GITHUB.COM/CYBERDECKZERO</text>
 </svg>

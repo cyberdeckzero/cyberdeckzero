@@ -48,7 +48,7 @@ root@cyberdeckzero:~$ cat profile.json
 ## // FEATURED BUILDS
 
 <p align="center">
-  <img src="./assets/builds.svg" width="100%" alt="Featured builds: Meetly, Imagnify, savethetokens, bettet-auth-poc, Flutter_UI, SpecSync">
+  <img src="./assets/builds.svg" width="100%" alt="Featured builds: Meetly, Imagnify, savethetokens, better-auth-poc, Flutter_UI, SpecSync, agent-telemetry">
 </p>
 
 | # | BUILD | WHAT IT DOES | STACK |
@@ -56,16 +56,17 @@ root@cyberdeckzero:~$ cat profile.json
 | 01 | **[Meetly](https://github.com/cyberdeckzero/Meetly)** | AI meeting intelligence platform — Turborepo monorepo with Next.js web app, Node API, and BullMQ workers | TypeScript · Next.js · Postgres · Drizzle · Redis · Better Auth |
 | 02 | **[Imagnify](https://github.com/cyberdeckzero/Imagnify)** | AI image studio with five generative workflows, subscription billing, and authenticated dashboards | Next.js · Stripe · Clerk · MongoDB · Cloudinary |
 | 03 | **[savethetokens](https://github.com/cyberdeckzero/savethetokens)** | Agent skill and CLI that cuts token burn via proactive compacting, context pruning, and savings telemetry | Python |
-| 04 | **[bettet-auth-poc](https://github.com/cyberdeckzero/bettet-auth-poc)** | Better Auth proof-of-concept with a pluggable data layer across factory API, JSON file, and MongoDB | TypeScript · Next.js · Better Auth · Docker |
+| 04 | **[better-auth-poc](https://github.com/cyberdeckzero/better-auth-poc)** | Better Auth proof-of-concept with a pluggable data layer across factory API, JSON file, and MongoDB | TypeScript · Next.js · Better Auth · Docker |
 | 05 | **[Flutter_UI](https://github.com/cyberdeckzero/Flutter_UI)** | Cross-platform Flutter UI system with feature modules, custom painters, and an embedded game | Dart · Flutter |
 | 06 | **[SpecSync](https://github.com/cyberdeckzero/SpecSync)** · **[API](https://github.com/cyberdeckzero/SpecSync-Backend)** | AI phone comparer with a React/Vite client and an Express/MongoDB backend | TypeScript · React · Express · Google AI · MongoDB |
+| 07 | **[agent-telemetry](https://github.com/cyberdeckzero/agent-telemetry)** | Local monitoring system for AI dev agents with stream normalization, loop/drift/failure detection, and a Python simulator | TypeScript · Next.js · Python · Vitest |
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
 ## // TELEMETRY
 
 <p align="center">
-  <img src="./assets/telemetry.svg" width="100%" alt="System telemetry: 30.1K source lines across 6 featured builds, 109 commits in SpecSync, 27 test files in Meetly, 23 Python modules in savethetokens">
+  <img src="./assets/telemetry.svg" width="100%" alt="System telemetry: 31.9K source lines across 7 featured builds, 109 commits in SpecSync, 27 test files in Meetly, 23 Python modules in savethetokens">
 </p>
 
 <p align="center">

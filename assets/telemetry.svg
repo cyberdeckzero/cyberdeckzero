@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 180" width="1280" height="180" role="img" aria-labelledby="telTitle telDesc">
   <title id="telTitle">System telemetry — measured source metrics</title>
-  <desc id="telDesc">30.1K source lines across 6 featured builds, 109 commits in SpecSync web and API, 27 test files in Meetly, 23 Python modules in savethetokens.</desc>
+  <desc id="telDesc">31.9K source lines across 7 featured builds, 109 commits in SpecSync web and API, 27 test files in Meetly, 23 Python modules in savethetokens.</desc>
 
   <defs>
     <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
@@ -63,7 +63,7 @@
   <g>
     <rect x="48" y="66" width="284" height="92" rx="7" fill="#070b13" stroke="#00f0ff" stroke-opacity="0.45"/>
     <rect x="48" y="66" width="4" height="92" rx="2" fill="#00f0ff"/>
-    <text x="68" y="114" class="num" fill="#00f0ff">30.1K</text>
+    <text x="68" y="114" class="num" fill="#00f0ff">31.9K</text>
     <text x="68" y="133" class="lbl">SOURCE LOC // FEATURED BUILDS</text>
     <text x="68" y="148" class="lbl-dim">CODE ONLY · DEPS + ASSETS EXCLUDED</text>
   </g>
