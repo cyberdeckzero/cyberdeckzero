@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 180" width="1280" height="180" role="img" aria-labelledby="telTitle telDesc">
-  <title id="telTitle">System telemetry — measured source metrics</title>
-  <desc id="telDesc">31.9K source lines across 7 featured builds, 109 commits in SpecSync web and API, 27 test files in Meetly, 23 Python modules in savethetokens.</desc>
+  <title id="telTitle">Engineering signals across featured systems</title>
+  <desc id="telDesc">27 test files in Meetly, 23 Python modules in savethetokens, 6 Vitest suites in agent-telemetry, and 2 live Vercel deployments.</desc>
 
   <defs>
     <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
@@ -55,43 +55,43 @@
   <rect width="1280" height="180" fill="url(#bg3)"/>
   <rect width="1280" height="180" fill="url(#scan3)"/>
 
-  <text x="48" y="38" class="thd"><tspan fill="#ff2bd6">//</tspan> SYSTEM TELEMETRY</text>
-  <text x="1232" y="36" text-anchor="end" class="tdim">STATIC AUDIT // MEASURED FROM HEAD</text>
+  <text x="48" y="38" class="thd"><tspan fill="#ff2bd6">//</tspan> TELEMETRY</text>
+  <text x="1232" y="36" text-anchor="end" class="tdim">VERIFIED SIGNALS // FEATURED SYSTEMS</text>
   <line x1="48" y1="52" x2="1232" y2="52" stroke="url(#rule3)" stroke-width="1"/>
 
   <!-- card 1 -->
   <g>
     <rect x="48" y="66" width="284" height="92" rx="7" fill="#070b13" stroke="#00f0ff" stroke-opacity="0.45"/>
     <rect x="48" y="66" width="4" height="92" rx="2" fill="#00f0ff"/>
-    <text x="68" y="114" class="num" fill="#00f0ff">31.9K</text>
-    <text x="68" y="133" class="lbl">SOURCE LOC // FEATURED BUILDS</text>
-    <text x="68" y="148" class="lbl-dim">CODE ONLY · DEPS + ASSETS EXCLUDED</text>
+    <text x="68" y="114" class="num" fill="#00f0ff">27</text>
+    <text x="68" y="133" class="lbl">TEST FILES // MEETLY</text>
+    <text x="68" y="148" class="lbl-dim">TURBOREPO MONOREPO COVERAGE</text>
   </g>
 
   <!-- card 2 -->
   <g>
     <rect x="352" y="66" width="284" height="92" rx="7" fill="#070b13" stroke="#ff2bd6" stroke-opacity="0.45"/>
     <rect x="352" y="66" width="4" height="92" rx="2" fill="#ff2bd6"/>
-    <text x="372" y="114" class="num" fill="#ff2bd6">109</text>
-    <text x="372" y="133" class="lbl">COMMITS // SPECSYNC</text>
-    <text x="372" y="148" class="lbl-dim">WEB CLIENT + BACKEND API</text>
+    <text x="372" y="114" class="num" fill="#ff2bd6">23</text>
+    <text x="372" y="133" class="lbl">PYTHON MODULES //</text>
+    <text x="372" y="148" class="lbl-dim">SAVETHETOKENS ENGINE</text>
   </g>
 
   <!-- card 3 -->
   <g>
     <rect x="656" y="66" width="284" height="92" rx="7" fill="#070b13" stroke="#39ff14" stroke-opacity="0.45"/>
     <rect x="656" y="66" width="4" height="92" rx="2" fill="#39ff14"/>
-    <text x="676" y="114" class="num" fill="#39ff14">27</text>
-    <text x="676" y="133" class="lbl">TEST FILES // MEETLY</text>
-    <text x="676" y="148" class="lbl-dim">MONOREPO COVERAGE</text>
+    <text x="676" y="114" class="num" fill="#39ff14">6</text>
+    <text x="676" y="133" class="lbl">VITEST SUITES //</text>
+    <text x="676" y="148" class="lbl-dim">AGENT-TELEMETRY DETECTORS</text>
   </g>
 
   <!-- card 4 -->
   <g>
     <rect x="960" y="66" width="284" height="92" rx="7" fill="#070b13" stroke="#ffb000" stroke-opacity="0.45"/>
     <rect x="960" y="66" width="4" height="92" rx="2" fill="#ffb000"/>
-    <text x="980" y="114" class="num" fill="#ffb000">23</text>
-    <text x="980" y="133" class="lbl">PYTHON MODULES //</text>
-    <text x="980" y="148" class="lbl-dim">SAVETHETOKENS ENGINE</text>
+    <text x="980" y="114" class="num" fill="#ffb000">2</text>
+    <text x="980" y="133" class="lbl">LIVE DEPLOYMENTS //</text>
+    <text x="980" y="148" class="lbl-dim">IMAGNIFY · SAVETHETOKENS</text>
   </g>
 </svg>

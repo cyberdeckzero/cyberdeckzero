@@ -28,7 +28,7 @@ root@cyberdeckzero:~$ cat profile.json
   "role": "Full-Stack Software Engineer",
   "base": "Indore, MP, India",
   "focus": ["production SaaS", "realtime analytics", "payments & auth infra", "AI workflows"],
-  "mode": "building · shipping · open to ambitious builds"
+  "open_to": "Remote Full-Stack / Backend Engineering roles (Worldwide)"
 }
 ```
 
@@ -48,30 +48,23 @@ root@cyberdeckzero:~$ cat profile.json
 ## // FEATURED BUILDS
 
 <p align="center">
-  <img src="./assets/builds.svg" width="100%" alt="Featured builds: Meetly, Imagnify, savethetokens, better-auth-poc, Flutter_UI, SpecSync, agent-telemetry">
+  <img src="./assets/builds.svg" width="100%" alt="Featured builds: Meetly, agent-telemetry, savethetokens, Imagnify, better-auth-poc">
 </p>
 
 | # | BUILD | WHAT IT DOES | STACK |
 | :-: | :--- | :--- | :--- |
 | 01 | **[Meetly](https://github.com/cyberdeckzero/Meetly)** | AI meeting intelligence platform — Turborepo monorepo with Next.js web app, Node API, and BullMQ workers | TypeScript · Next.js · Postgres · Drizzle · Redis · Better Auth |
-| 02 | **[Imagnify](https://github.com/cyberdeckzero/Imagnify)** | AI image studio with five generative workflows, subscription billing, and authenticated dashboards | Next.js · Stripe · Clerk · MongoDB · Cloudinary |
-| 03 | **[savethetokens](https://github.com/cyberdeckzero/savethetokens)** | Agent skill and CLI that cuts token burn via proactive compacting, context pruning, and savings telemetry | Python |
-| 04 | **[better-auth-poc](https://github.com/cyberdeckzero/better-auth-poc)** | Better Auth proof-of-concept with a pluggable data layer across factory API, JSON file, and MongoDB | TypeScript · Next.js · Better Auth · Docker |
-| 05 | **[Flutter_UI](https://github.com/cyberdeckzero/Flutter_UI)** | Cross-platform Flutter UI system with feature modules, custom painters, and an embedded game | Dart · Flutter |
-| 06 | **[SpecSync](https://github.com/cyberdeckzero/SpecSync)** · **[API](https://github.com/cyberdeckzero/SpecSync-Backend)** | AI phone comparer with a React/Vite client and an Express/MongoDB backend | TypeScript · React · Express · Google AI · MongoDB |
-| 07 | **[agent-telemetry](https://github.com/cyberdeckzero/agent-telemetry)** | Local monitoring system for AI dev agents with stream normalization, loop/drift/failure detection, and a Python simulator | TypeScript · Next.js · Python · Vitest |
+| 02 | **[agent-telemetry](https://github.com/cyberdeckzero/agent-telemetry)** | Local monitoring system for AI dev agents with stream normalization, loop/drift/failure detection, and a Python simulator | TypeScript · Next.js · Python · Vitest |
+| 03 | **[savethetokens](https://github.com/cyberdeckzero/savethetokens)** · [Live](https://savethetokens.vercel.app) | Agent skill and CLI that cuts token burn via proactive compacting, context pruning, and savings telemetry | Python |
+| 04 | **[Imagnify](https://github.com/cyberdeckzero/Imagnify)** · [Live](https://imagnify.vercel.app) | AI image studio with five generative workflows, subscription billing, and authenticated dashboards | Next.js · Stripe · Clerk · MongoDB · Cloudinary |
+| 05 | **[better-auth-poc](https://github.com/cyberdeckzero/better-auth-poc)** | Better Auth proof-of-concept with a pluggable data layer across factory API, JSON file, and MongoDB | TypeScript · Next.js · Better Auth · Docker |
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
 ## // TELEMETRY
 
 <p align="center">
-  <img src="./assets/telemetry.svg" width="100%" alt="System telemetry: 31.9K source lines across 7 featured builds, 109 commits in SpecSync, 27 test files in Meetly, 23 Python modules in savethetokens">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyberdeckzero&layout=compact&hide_border=true&bg_color=05060A&title_color=FF2BD6&text_color=E6EDF3&langs_count=8" height="170" alt="Top languages">
-  <img src="https://streak-stats.demolab.com?user=cyberdeckzero&hide_border=true&background=05060A&ring=00F0FF&fire=FF2BD6&currStreakLabel=39FF14&sideLabels=E6EDF3&dates=7F8AA3&currStreakNum=00F0FF&sideNums=FF2BD6" height="170" alt="GitHub streak">
+  <img src="./assets/telemetry.svg" width="100%" alt="Engineering signals: 27 test files in Meetly, 23 Python modules in savethetokens, 6 Vitest suites in agent-telemetry, 2 live Vercel deployments">
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
