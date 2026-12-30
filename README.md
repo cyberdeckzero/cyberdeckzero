@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://raghav.life"><img src="https://img.shields.io/badge/PORTFOLIO-raghav.life-00F0FF?style=flat-square&labelColor=070B14&logo=vercel&logoColor=00F0FF" alt="Portfolio"></a>
-  <a href="mailto:356982305+cyberdeckzero@users.noreply.github.com"><img src="https://img.shields.io/badge/EMAIL-redclaww02%40gmail.com-FF2BD6?style=flat-square&labelColor=070B14&logo=gmail&logoColor=FF2BD6" alt="Email"></a>
   <a href="https://linkedin.com/in/redclawww"><img src="https://img.shields.io/badge/LINKEDIN-redclawww-39FF14?style=flat-square&labelColor=070B14&logo=linkedin&logoColor=39FF14" alt="LinkedIn"></a>
   <a href="https://twitter.com/red_claww"><img src="https://img.shields.io/badge/X-red__claww-A06BFF?style=flat-square&labelColor=070B14&logo=x&logoColor=A06BFF" alt="X"></a>
 </p>
